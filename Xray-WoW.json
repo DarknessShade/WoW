@@ -73,17 +73,17 @@
           "mtu": 1280,
           "peers": [
             {
-              "endpoint": "188.114.97.213:859",
+              "endpoint": "188.114.98.209:8742",
               "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
               "keepAlive": 25
             }
           ],
           "reserved": [
-            99,
-            233,
-            123
+            252,
+            173,
+            252
           ],
-          "secretKey": "CAF6rMVzQwTX6JCDgfRImhtfMrQ16pdRgHjUsBgDNXk="
+          "secretKey": "iBQIiwb862gbutqSf6ZD62RCbCmOq7KbfN/9WYff/WA="
         },
         "tag": "chain",
         "streamSettings": {
@@ -102,17 +102,17 @@
           "mtu": 1280,
           "peers": [
             {
-              "endpoint": "188.114.96.208:4198",
+              "endpoint": "188.114.97.208:1843",
               "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
               "keepAlive": 25
             }
           ],
           "reserved": [
-            45,
-            10,
-            225
+            95,
+            104,
+            181
           ],
-          "secretKey": "2JU3nJIsSsDMnK/Hd30Vz+lPmz690uGT7O6uR82Qj2E=",
+          "secretKey": "GEWy469Ef8M4SaS/OHSccVSQM76EBWDEfegLQ9AFI3Q=",
           "wnoise": "quic",
           "wnoisecount": "10-15",
           "wpayloadsize": "5-10",
@@ -292,17 +292,17 @@
           "mtu": 1280,
           "peers": [
             {
-              "endpoint": "188.114.97.213:859",
+              "endpoint": "188.114.98.209:8742",
               "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
               "keepAlive": 25
             }
           ],
           "reserved": [
-            99,
-            233,
-            123
+            252,
+            173,
+            252
           ],
-          "secretKey": "CAF6rMVzQwTX6JCDgfRImhtfMrQ16pdRgHjUsBgDNXk=",
+          "secretKey": "iBQIiwb862gbutqSf6ZD62RCbCmOq7KbfN/9WYff/WA=",
           "wnoise": "quic",
           "wnoisecount": "10-15",
           "wpayloadsize": "5-10",
