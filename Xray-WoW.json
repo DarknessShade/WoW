@@ -73,17 +73,17 @@
           "mtu": 1280,
           "peers": [
             {
-              "endpoint": "188.114.96.88:1014",
+              "endpoint": "188.114.99.30:890",
               "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
               "keepAlive": 25
             }
           ],
           "reserved": [
-            23,
-            200,
-            54
+            245,
+            246,
+            190
           ],
-          "secretKey": "eDtlVXrHGZlxzzesOhPbPwxKnZetf0g6yWkltxHqOHc="
+          "secretKey": "AFgH5qNJ3lK9mskJwqioRQGusK6TD2ZAMqzMzU8P83M="
         },
         "tag": "chain",
         "streamSettings": {
@@ -102,17 +102,17 @@
           "mtu": 1280,
           "peers": [
             {
-              "endpoint": "188.114.96.225:946",
+              "endpoint": "188.114.96.27:7103",
               "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
               "keepAlive": 25
             }
           ],
           "reserved": [
-            97,
-            225,
-            145
+            87,
+            112,
+            118
           ],
-          "secretKey": "MPdJzsluo5FgjpIQlrlkFbWxJ6Mfx5JgZS7aps5QKXs=",
+          "secretKey": "KK6wmQZKRA0XhawwzVwfxOAy779KWyh55QwBmtQjQlY=",
           "wnoise": "quic",
           "wnoisecount": "10-15",
           "wpayloadsize": "5-10",
@@ -292,17 +292,17 @@
           "mtu": 1280,
           "peers": [
             {
-              "endpoint": "188.114.96.88:1014",
+              "endpoint": "188.114.99.30:890",
               "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
               "keepAlive": 25
             }
           ],
           "reserved": [
-            23,
-            200,
-            54
+            245,
+            246,
+            190
           ],
-          "secretKey": "eDtlVXrHGZlxzzesOhPbPwxKnZetf0g6yWkltxHqOHc=",
+          "secretKey": "AFgH5qNJ3lK9mskJwqioRQGusK6TD2ZAMqzMzU8P83M=",
           "wnoise": "quic",
           "wnoisecount": "10-15",
           "wpayloadsize": "5-10",
